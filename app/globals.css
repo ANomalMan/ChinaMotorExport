@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  background: #0a0e1a;
+  color: #e7ecf5;
+  font-feature-settings: "ss01", "cv01";
+}
+
+body {
+  min-height: 100vh;
+}
+
+@layer components {
+  .container-x {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-accent-500 hover:bg-accent-600 text-white font-medium px-5 py-2.5 transition-colors;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border border-ink-600 hover:border-ink-500 text-slate-200 font-medium px-5 py-2.5 transition-colors;
+  }
+  .input-dark {
+    @apply w-full bg-ink-800 border border-ink-600 rounded-md px-3 py-2 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-accent-500;
+  }
+  .card {
+    @apply bg-ink-800 border border-ink-700 rounded-lg overflow-hidden hover:border-ink-600 transition;
+  }
+}
